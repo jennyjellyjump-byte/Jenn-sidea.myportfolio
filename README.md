@@ -1,31 +1,26 @@
-# Jenny Li — GitHub Pages website
+# Jenny Li — Portfolio for GitHub Pages
 
-完整静态版 / exported from the latest published site, 2026-11-12 (New York).
+完整静态网站 · 2026-12-07
 
-## 上传到 GitHub
+## 上传
 
-1. 解压 ZIP。上传解压后里面的全部内容，不要上传 ZIP 本身，也不要只上传 index.html。
-2. 仓库最外层应直接包含 index.html、about/、additional/、projects/、assets/、media/ 和 .nojekyll。
-3. 在 GitHub 仓库的 Settings → Pages 中，选择 Deploy from a branch、main、/(root)，然后 Save。
-4. 等部署成功，使用 GitHub Pages 显示的网址。不要把仓库页面网址当成作品集网址。
+解压后，把文件夹里面的全部内容上传到 GitHub 仓库。不要上传 ZIP 本身。
+仓库根目录直接放 index.html，与 assets、media、projects、about、additional、play 文件夹并列。保留文件夹结构。
 
-如果用网页上传，可以分批上传文件夹；保持目录结构不变。
-官方说明：https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+在仓库 Settings → Pages，选择 Deploy from a branch → main → /(root)，保存。使用 Pages 提供的网址访问。
 
-## 包含内容
+替换旧网站时，请覆盖同路径的 HTML、CSS 和图片，并上传新增的 play 文件夹与 assets 文件。
 
-- 最新互动桌面（AI 金属物件和压印票卡），hover、键盘和手机入口
-- 四个精选项目、Additional Work 筛选、About 与联系方式
-- 所有已发布项目的独立详情页与图片，包括 Athena Time 新图和原作品集补图
-- 所有项目详情页图片去重，保留无背景图库排版
-- Insight Instability 的六张新版 Figma 设计图
-- Additional Work 项目顶部和底部返回对应列表
-- Minor in Studio Art 教育信息
-- 相对路径，适用于 username.github.io 和 username.github.io/repository-name/
+## 本版本
 
-## 后续更新
+- 居中小册子首页、迷宫悬停动画、翻页和四个项目入口
+- 统一的蓝橙绿黄色板、纸张颗粒与浅色背景
+- Work 下拉菜单：Selected Work / Additional Work
+- Play 下拉菜单：Sip of Fate（今日饮签）
+- About、全部项目详情、作品图片和 LinkedIn 联系方式
+- Sip of Fate 可独立运行，包含抽签与无咖啡因选项
 
-这是可独立运行的静态网站，不需要安装依赖、编译或 API 密钥。
-不包含原网站的登录、编辑后台、数据库和上传接口。原网站后台的更新不会自动同步到 GitHub；更新时重新导出或修改相应 HTML/图片，再上传替换。
+无需构建或安装依赖，不需要 API 密钥。使用相对路径，支持 GitHub Pages 的仓库子路径。
+Sip of Fate 的中文网络字体来自 Google Fonts；离线时使用系统字体。Figma 等外部链接需要网络及相应访问权限。
 
-Figma prototype 链接仍跳转到 Figma，访问取决于你在 Figma 的分享设置。
+这是静态版本，不包含内容编辑后台。以后修改相应文件后重新上传即可。此打包不改变现有公开网站。

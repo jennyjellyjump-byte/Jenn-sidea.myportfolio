@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日饮签 · Sip of Fate</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&amp;display=swap">
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --paper: #f3eedf;
+    --red: #9e3024;
+    --ink: #322824;
+    --line: #c3a69b;
+    --display-zh: "ZCOOL XiaoWei", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+    --grain: url("data:image/png;base64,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");
+    --typewriter: "Courier New", Courier, monospace;
+  }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 28px 20px;
+    color: var(--ink);
+    background: var(--grain), radial-gradient(ellipse at 50% 30%, #faf5e6, #e9ddc3 92%);
+    font: 16px/1.5 Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  }
+  main { width: min(100%, 480px); text-align: center; }
+  .date {
+    display: block;
+    border-block: 1px solid var(--line);
+    margin-inline: auto;
+    width: min(100%, 280px);
+    padding: 10px 0;
+    color: var(--red);
+    font: 12px/1.4 var(--typewriter);
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .layout { display: grid; justify-items: center; gap: 18px; padding-top: 22px; }
+  h1 { margin: 0; color: var(--red); font-size: clamp(42px, 7vw, 72px); line-height: 1.08; font-weight: 500; }
+  h1 span[lang], .seal, .sign { font-family: var(--display-zh); font-weight: 400; }
+  h1 span[lang] {
+    display: block;
+    white-space: nowrap;
+    font-size: clamp(48px, 9vw, 80px);
+    line-height: 1.12;
+    letter-spacing: .015em;
+  }
+  .english-title {
+    display: block;
+    margin-top: 12px;
+    font: 400 clamp(16px, 2.8vw, 21px)/1.3 var(--typewriter);
+    letter-spacing: .13em;
+    text-transform: uppercase;
+  }
+  .intro p { margin: 12px auto 0; max-width: 34ch; }
+  form { display: grid; gap: 12px; justify-items: center; }
+  label { display: flex; align-items: center; gap: 8px; min-height: 36px; }
+  input { accent-color: var(--red); width: 17px; height: 17px; margin: 0; }
+  button { min-height: 46px; padding: 8px 18px; font: inherit; color: #fff6e7; border: 1px solid var(--red); background: var(--red); cursor: pointer; }
+  button:hover { background: #78231a; }
+  :focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
+  .scene { width: min(100%, 310px); margin-inline: auto; perspective: 1000px; }
+  .card { position: relative; display: grid; min-height: 325px; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.25,.7,.25,1); }
+  .card.flipped { transform: rotateY(180deg); }
+  .face {
+    grid-area: 1 / 1;
+    position: relative;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    padding: 30px 24px;
+    border: 1px solid var(--red);
+    outline: 1px solid var(--red);
+    outline-offset: -8px;
+    background: var(--grain), #fbf1d9;
+    box-shadow: 0 9px 20px #49251720;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .covered {
+    background: var(--grain), radial-gradient(ellipse at 50% 42%, #ab3b2c, #822a21);
+    color: #fff0d6;
+    outline-color: #e9bba0;
+  }
+  .corners { position: absolute; inset: 14px; pointer-events: none; }
+  .corners::before, .corners::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(currentColor, currentColor) left top / 21px 1px,
+      linear-gradient(currentColor, currentColor) left top / 1px 21px,
+      linear-gradient(currentColor, currentColor) right top / 21px 1px,
+      linear-gradient(currentColor, currentColor) right top / 1px 21px;
+    background-repeat: no-repeat;
+    opacity: .72;
+  }
+  .corners::after { transform: rotate(180deg); }
+  .seal { position: relative; }
+  .seal::before, .seal::after {
+    content: "";
+    position: absolute;
+    left: calc(50% - 3px);
+    width: 6px;
+    height: 6px;
+    border: 1px solid currentColor;
+    transform: rotate(45deg);
+  }
+  .seal::before { top: -24px; }
+  .seal::after { bottom: -24px; }
+  .seal { writing-mode: vertical-rl; border: 3px double currentColor; padding: 14px 10px; font-size: 60px; line-height: 1; letter-spacing: .08em; }
+  .reveal { transform: rotateY(180deg); }
+  .sign { margin: 0; color: var(--red); font-size: 49px; line-height: 1.15; }
+  .arcana { margin: 0 0 7px; color: var(--red); font: 12px/1.4 var(--typewriter); text-transform: uppercase; letter-spacing: .05em; }
+  .fortune { margin: 12px 0; }
+  .pairing { margin: 9px 0 0; font-size: .85rem; }
+  .pairing span { display: block; }
+  .pairing span + span { margin-top: 4px; }
+  .fortune span { display: block; }
+  .fortune span + span { margin-top: 5px; font-size: .9rem; }
+  .order { margin: 0; padding-top: 13px; border-top: 1px solid var(--line); width: 100%; }
+  .brand { display: block; color: var(--red); font: 700 12px/1.5 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  .drink { display: block; margin-top: 4px; font-size: 1.08rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+</style>
+</head>
+<body><nav aria-label="Portfolio navigation" style="position:relative;z-index:20;padding:18px 24px;font:13px/1.5 monospace"><a href="../../index.html" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px">Back to Jenny’s portfolio</a></nav>
+<main>
+  <time class="date" id="date"></time>
+  <div class="layout">
+    <section class="intro">
+      <h1><span lang="zh-Hans">今日饮签</span><span class="english-title">Sip of Fate</span></h1>
+      <p>Can’t decide what to drink? Draw a tarot card for a small reading and today’s drink.</p>
+      <noscript><p>Enable JavaScript to draw your card.</p></noscript>
+    </section>
+    <div class="scene">
+      <div class="card" id="card">
+        <div class="face covered" aria-hidden="true"><span class="corners"></span><span class="seal" lang="zh-Hans">饮签</span></div>
+        <section class="face reveal" id="reveal" aria-hidden="true">
+          <span class="corners" aria-hidden="true"></span>
+          <p class="arcana"></p>
+          <h2 class="sign" lang="zh-Hans"></h2>
+          <p class="fortune"><span lang="zh-Hans"></span><span></span></p>
+          <p class="order"><span class="brand"></span><span class="drink"></span></p>
+          <p class="pairing"><span lang="zh-Hans"></span><span></span></p>
+        </section>
+      </div>
+    </div>
+      <form id="draw">
+        <label><input type="checkbox" id="caffeine-free"> Caffeine-free</label>
+        <button id="draw-button" type="submit">Draw today’s card</button>
+      </form>
+    <div class="sr-only" role="status" id="announcement"></div>
+  </div>
+</main>
+<script>
+  // Edit these entries to swap in your usual orders.
+  const cards = [
+    {"arcana": "0 · The Fool", "tarot": "愚者", "zh": "愚者鼓励你给新鲜事留个位置。今天可以换条路走。", "en": "The Fool invites a small experiment. Take a different route today.", "drinks": [{"brand": "HEYTEA", "drink": "Grape fruit tea", "caffeineFree": false, "pairZh": "葡萄果茶带一点酸，也带一点甜，适合想试点新东西的时候。", "pairEn": "Sweet-tart grape tea is an easy change from your usual order."}, {"brand": "HEYTEA", "drink": "Mango fruit tea", "caffeineFree": false, "pairZh": "芒果的果香够鲜明，适合给熟悉的一天换个口味。", "pairEn": "Bright mango is a small change to a familiar day."}]},
+    {"arcana": "I · The Magician", "tarot": "魔术师", "zh": "魔术师提醒你先用手上已有的东西。挑一件熟悉的事，只换一个做法。", "en": "The Magician works with what’s at hand. Change one thing about a familiar routine.", "drinks": [{"brand": "CoCo", "drink": "Milk tea with pudding", "caffeineFree": false, "pairZh": "奶茶还是熟悉的味道，换成布丁就多了一点新口感。", "pairEn": "Adding pudding changes the texture of a familiar milk tea with one small tweak."}, {"brand": "CoCo", "drink": "Oolong milk tea with pudding", "caffeineFree": false, "pairZh": "焙香的乌龙配软布丁，试一个熟悉配料的新组合。", "pairEn": "Roasted oolong and soft pudding give familiar ingredients a new combination."}]},
+    {"arcana": "II · The High Priestess", "tarot": "女祭司", "zh": "女祭司让你听听自己的直觉。问别人意见前，先写一句你自己的想法。", "en": "The High Priestess points inward. Write down your own take before asking around.", "drinks": [{"brand": "Molly Tea", "drink": "Jasmine milk tea", "caffeineFree": false, "pairZh": "茉莉香是喝慢一点才更容易察觉的小细节。", "pairEn": "The jasmine is the kind of quiet detail you notice when you take your time."}, {"brand": "Molly Tea", "drink": "Jasmine tea latte", "caffeineFree": false, "pairZh": "少一点配料，茉莉的香气更容易被留意到。", "pairEn": "A simple latte gives the jasmine aroma room to come through."}]},
+    {"arcana": "III · The Empress", "tarot": "皇后", "zh": "皇后提醒你照顾自己的感受。今天给自己留一段完整的休息。", "en": "The Empress is about care. Set aside a real break today.", "drinks": [{"brand": "CoCo", "drink": "Pearl milk tea", "caffeineFree": false, "pairZh": "奶茶加珍珠，喝起来有点像一份可以慢慢吃的小甜点。", "pairEn": "Milky tea and chewy pearls make this a little dessert worth slowing down for."}, {"brand": "Starbucks", "drink": "Vanilla steamed milk", "caffeineFree": true, "pairZh": "如果想慢慢休息一下，热奶和香草就能当个小甜点。", "pairEn": "Warm milk and vanilla make a small dessert for a quiet break."}]},
+    {"arcana": "IV · The Emperor", "tarot": "皇帝", "zh": "皇帝讲的是秩序。看消息前，先决定今天最想做完什么。", "en": "The Emperor brings structure. Pick one priority before checking your messages.", "drinks": [{"brand": "Starbucks", "drink": "Iced vanilla latte", "caffeineFree": false, "pairZh": "拿铁的咖啡和牛奶是熟悉的组合，香草只加一点甜。", "pairEn": "Coffee and milk give you a familiar base, with a little sweetness from the vanilla."}, {"brand": "Starbucks", "drink": "Iced Americano", "caffeineFree": false, "pairZh": "冰美式的味道直接，适合选定重点后开始做事。", "pairEn": "A straightforward iced Americano fits a morning with one clear priority."}]},
+    {"arcana": "V · The Hierophant", "tarot": "教皇", "zh": "教皇讲的是从经验中学习。今天试试朋友推荐过、你一直没点的那杯。", "en": "The Hierophant learns through shared tradition. Try a friend’s usual order today.", "drinks": [{"brand": "CoCo", "drink": "Black tea latte", "caffeineFree": false, "pairZh": "先从经典的红茶拿铁开始，喝得出茶和奶各自的味道。", "pairEn": "Black tea and milk make a classic starting point."}, {"brand": "CoCo", "drink": "Classic milk tea", "caffeineFree": false, "pairZh": "先试一杯经典款，才更容易理解为什么有人总点它。", "pairEn": "Start with the classic and see why it might be someone’s usual."}]},
+    {"arcana": "VI · The Lovers", "tarot": "恋人", "zh": "恋人牌也关乎选择。两个选项都不错时，想想哪个更符合你今天需要的东西。", "en": "The Lovers is about choosing by your values. Ask what matters most today.", "drinks": [{"brand": "CoCo", "drink": "Passion fruit green tea", "caffeineFree": false, "pairZh": "百香果有酸甜，绿茶有一点涩，适合想要果味也想要茶味的时候。", "pairEn": "Passion fruit and green tea give you both tang and a tea finish."}, {"brand": "HEYTEA", "drink": "Strawberry fruit tea", "caffeineFree": false, "pairZh": "想要茶味和果味都在的时候，草莓的酸甜有自己的位置。", "pairEn": "Strawberry brings a sweet-tart note without having to give up the tea."}]},
+    {"arcana": "VII · The Chariot", "tarot": "战车", "zh": "战车讲的是方向。今天选一个目的地，先把一件事推进。", "en": "The Chariot is about direction. Pick one destination and move one thing forward.", "drinks": [{"brand": "HEYTEA", "drink": "Lemon green tea", "caffeineFree": false, "pairZh": "柠檬绿茶的酸味干脆，适合带着出门。", "pairEn": "The sharp lemon finish suits a drink you can take on the move."}, {"brand": "Starbucks", "drink": "Cold brew", "caffeineFree": false, "pairZh": "口味干净、方便带走，适合定好一个目的地就出发。", "pairEn": "A straightforward cold brew is easy to take once you’ve picked a destination."}]},
+    {"arcana": "VIII · Strength", "tarot": "力量", "zh": "力量牌讲耐心。遇到卡住的事，先做你能控制的一小步。", "en": "Strength favors patience. Take the smallest step you can control.", "drinks": [{"brand": "Molly Tea", "drink": "Osmanthus milk tea", "caffeineFree": false, "pairZh": "桂花的香气淡淡的，慢慢喝才更容易留意到。", "pairEn": "The soft osmanthus aroma rewards a slower sip."}, {"brand": "Molly Tea", "drink": "Jasmine milk tea", "caffeineFree": false, "pairZh": "茉莉香不抢，慢慢喝才更容易察觉。", "pairEn": "The gentle jasmine aroma rewards a slower sip."}]},
+    {"arcana": "IX · The Hermit", "tarot": "隐士", "zh": "隐士代表独处和反思。今天留十分钟，不看手机，也不用做事。", "en": "The Hermit makes room for reflection. Take ten minutes away from your phone.", "drinks": [{"brand": "Starbucks", "drink": "Steamed milk with vanilla", "caffeineFree": true, "pairZh": "一杯温香草牛奶，适合安静坐一会儿、慢慢喝。", "pairEn": "Warm vanilla milk is a gentle drink for a quiet moment."}, {"brand": "Starbucks", "drink": "Warm apple juice", "caffeineFree": true, "pairZh": "温热的苹果香适合安静坐一会儿。", "pairEn": "Warm apple juice suits a quiet pause."}]},
+    {"arcana": "X · Wheel of Fortune", "tarot": "命运之轮", "zh": "命运之轮提醒你给变化留点余地。计划有变时，先看看附近有什么好去处。", "en": "The Wheel makes room for change. If plans shift, see what’s nearby.", "drinks": [{"brand": "HEYTEA", "drink": "Mango pomelo drink", "caffeineFree": false, "pairZh": "芒果的甜和柚子的微苦，像今天可能出现的小转折。", "pairEn": "Sweet mango and a bittersweet pomelo finish give the drink a little turn of its own."}, {"brand": "CoCo", "drink": "Passion fruit green tea", "caffeineFree": false, "pairZh": "百香果的甜先出来，绿茶的微涩随后才到，喝起来有个小转折。", "pairEn": "Sweet passion fruit gives way to a tea finish, a small turn in each sip."}]},
+    {"arcana": "XI · Justice", "tarot": "正义", "zh": "正义牌请你把事实和猜测分开。今天做决定前，各写下一条。", "en": "Justice asks for a fair read. Before making a choice, write down one fact and one assumption.", "drinks": [{"brand": "Starbucks", "drink": "Unsweetened iced black tea", "caffeineFree": false, "pairZh": "冰红茶选无糖，茶味更直接，想加甜也可以再决定。", "pairEn": "Start with unsweetened iced tea so you can taste the base before deciding whether to sweeten it."}, {"brand": "Molly Tea", "drink": "Plain jasmine green tea", "caffeineFree": false, "pairZh": "先喝纯茶，再决定要不要加奶，比较起来更清楚。", "pairEn": "Try the plain tea first so you can judge whether you actually want milk."}]},
+    {"arcana": "XII · The Hanged Man", "tarot": "倒吊人", "zh": "倒吊人让你换个角度。卡住时，把问题写下来，换个地方再看。", "en": "The Hanged Man asks for a new angle. Write down the problem, then revisit it somewhere else.", "drinks": [{"brand": "Molly Tea", "drink": "Jasmine green tea", "caffeineFree": false, "pairZh": "茉莉绿茶清淡一点，适合带着走一圈再回来想。", "pairEn": "Light jasmine green tea makes a good companion for that short walk."}, {"brand": "HEYTEA", "drink": "Lemon green tea", "caffeineFree": false, "pairZh": "如果平时都喝奶茶，可以试一次清爽的柠檬茶。", "pairEn": "Swap your usual milk tea for a bright lemon tea and see what you miss."}]},
+    {"arcana": "XIII · Death", "tarot": "死神", "zh": "死神牌象征结束和转变。今天挑一件已经不适合自己的小习惯，放下它一次。", "en": "Death marks an ending that makes room for change. Skip one habit that no longer serves you today.", "drinks": [{"brand": "Molly Tea", "drink": "Plain roasted oolong tea, if available", "caffeineFree": false, "pairZh": "平时点奶茶的话，今天换一杯纯乌龙，看看你会不会喜欢茶本身的焙香。", "pairEn": "If you usually add milk, try plain oolong and see what you notice in its roasted flavor."}, {"brand": "CoCo", "drink": "Taro milk tea, if available", "caffeineFree": false, "pairZh": "平时点果茶的话，换成绵密的芋头，连口感都能换个角度。", "pairEn": "If you usually order fruit tea, creamy taro offers a different texture to consider."}]},
+    {"arcana": "XIV · Temperance", "tarot": "节制", "zh": "节制讲的是调和。给难做的事配一个能喘口气的间隔。", "en": "Temperance is about balance. Pair a demanding task with a short break.", "drinks": [{"brand": "Starbucks", "drink": "Iced oat milk matcha latte", "caffeineFree": false, "pairZh": "燕麦奶让抹茶的苦味柔和一点，两种味道都还在。", "pairEn": "Oat milk softens the matcha’s bitterness while letting it come through."}, {"brand": "CoCo", "drink": "Black tea latte, lightly sweetened", "caffeineFree": false, "pairZh": "牛奶让红茶更柔和，少一点糖还能喝到茶味。", "pairEn": "Milk softens the black tea, and light sweetness still lets the tea come through."}]},
+    {"arcana": "XV · The Devil", "tarot": "恶魔", "zh": "恶魔牌让你留意那些下意识的选择。点单前问一句：我今天是真的想喝这个吗？", "en": "The Devil asks you to notice what you choose on autopilot. Pause before ordering and see what you actually want.", "drinks": [{"brand": "Starbucks", "drink": "Tall iced mocha", "caffeineFree": false, "pairZh": "如果今天就是想喝巧克力，点一杯小杯冰摩卡，好好享受那口可可味。", "pairEn": "If chocolate is what you really want, a small iced mocha gives you that cocoa flavor."}, {"brand": "CoCo", "drink": "Milk tea with pudding", "caffeineFree": false, "pairZh": "如果这次真正想吃的是布丁，选自己最想要的一个配料就够。", "pairEn": "If pudding is what you really want, let that be the one topping you choose."}]},
+    {"arcana": "XVI · The Tower", "tarot": "高塔", "zh": "高塔象征计划突然被打乱。要是今天有变动，先确定接下来十分钟能做什么。", "en": "The Tower points to disruption. If a plan falls through, decide what you can do in the next ten minutes.", "drinks": [{"brand": "CoCo", "drink": "Sparkling lemonade, if available", "caffeineFree": true, "pairZh": "柠檬和气泡的口感都很鲜明，适合换个节奏，喘口气再继续。", "pairEn": "Tart lemon and bubbles offer a crisp change of pace before you get back to it."}, {"brand": "Starbucks", "drink": "Lemonade", "caffeineFree": true, "pairZh": "柠檬的酸爽能给打乱的节奏切个段落。", "pairEn": "Tart lemonade gives a disrupted day a clear change of pace."}]},
+    {"arcana": "XVII · The Star", "tarot": "星星", "zh": "星星提醒你可以重新找回一点希望。下午挑一件小事重新开始。", "en": "The Star is about renewal. Give one small thing a fresh start this afternoon.", "drinks": [{"brand": "Starbucks", "drink": "Apple juice", "caffeineFree": true, "pairZh": "苹果汁清甜简单，适合给下午换个开头。", "pairEn": "Simple, bright apple juice suits a low-effort afternoon reset."}, {"brand": "Starbucks", "drink": "Lemonade", "caffeineFree": true, "pairZh": "酸甜清亮，适合陪你给下午开个新头。", "pairEn": "A bright sip suits a fresh start in the afternoon."}]},
+    {"arcana": "XVIII · The Moon", "tarot": "月亮", "zh": "月亮牌提醒你，事情还没看清时可以先等等。今天遇到模糊的消息，先问一句具体的。", "en": "The Moon points to uncertainty. If a message is vague, ask one specific follow-up before guessing.", "drinks": [{"brand": "Starbucks", "drink": "Plain steamed milk", "caffeineFree": true, "pairZh": "热牛奶的味道很熟悉，适合在事情还没想明白的时候，手里先拿一杯简单的。", "pairEn": "Warm plain milk is a familiar choice while the rest of the day is still up in the air."}, {"brand": "Starbucks", "drink": "Plain steamed oat milk", "caffeineFree": true, "pairZh": "有些事一时说不清，先喝杯味道简单的温饮。", "pairEn": "Plain warm oat milk is a simple choice when the rest of the day feels unclear."}]},
+    {"arcana": "XIX · The Sun", "tarot": "太阳", "zh": "太阳牌提醒你留意眼前的小快乐。今天有太阳的话，出去晒五分钟。", "en": "The Sun points to simple joy. Step outside for five minutes if it’s bright out.", "drinks": [{"brand": "Starbucks", "drink": "Lemonade", "caffeineFree": true, "pairZh": "柠檬水明亮又酸甜，很适合配这个小小的户外休息。", "pairEn": "Bright, tart lemonade fits a little break in the sun."}, {"brand": "HEYTEA", "drink": "Mango pomelo drink", "caffeineFree": false, "pairZh": "芒果的甜和柚子的清爽，很适合陪你出门晒会儿太阳。", "pairEn": "Sweet mango and bright pomelo go nicely with a break outdoors."}]},
+    {"arcana": "XX · Judgement", "tarot": "审判", "zh": "审判牌也代表重新回应一个念头。把最近一直想做的一件小事提上日程。", "en": "Judgement is a call to revisit something you’ve been putting off. Give it a time today.", "drinks": [{"brand": "HEYTEA", "drink": "Strawberry fruit tea", "caffeineFree": false, "pairZh": "草莓果茶的酸甜很鲜明，适合配一个终于做了的决定。", "pairEn": "Bright strawberry flavor suits the feeling of finally acting on an idea."}, {"brand": "Starbucks", "drink": "Cappuccino", "caffeineFree": false, "pairZh": "把惦记的事情写进日程后，用一杯有奶泡的咖啡给行动开个头。", "pairEn": "Once you’ve scheduled that idea, a foamy coffee makes a small ritual of getting started."}]},
+    {"arcana": "XXI · The World", "tarot": "世界", "zh": "世界牌代表收尾。挑一件做完的小事，允许自己今天就做到这里。", "en": "The World marks completion. Name one thing you finished and let it be enough.", "drinks": [{"brand": "CoCo", "drink": "Plain taro milk, if available", "caffeineFree": false, "pairZh": "芋头奶的绵密口感，很适合当一天的甜点收尾。", "pairEn": "Creamy taro milk feels like a small dessert at the end of the day."}, {"brand": "Starbucks", "drink": "Steamed milk with vanilla", "caffeineFree": true, "pairZh": "温热的香草奶很适合收工后喝，像给这一天画个句号。", "pairEn": "Warm vanilla milk makes a gentle way to close the day."}]}
+  ];
+
+  const card = document.querySelector('#card');
+  const reveal = document.querySelector('#reveal');
+  const caffeineFree = document.querySelector('#caffeine-free');
+  const button = document.querySelector('#draw-button');
+  const announcement = document.querySelector('#announcement');
+  const date = document.querySelector('#date');
+
+  function showDate(today) {
+    const parts = [today.getFullYear(), today.getMonth() + 1, today.getDate()];
+    date.dateTime = parts.map(value => String(value).padStart(2, '0')).join('-');
+    date.textContent = new Intl.DateTimeFormat('en', { dateStyle: 'long' }).format(today);
+  }
+
+  showDate(new Date());
+
+  let previousDraw;
+
+  function eligibleDrinks(item) {
+    return item.drinks.filter(drink => !caffeineFree.checked || drink.caffeineFree);
+  }
+
+  function pick(items) {
+    return items[Math.floor(Math.random() * items.length)];
+  }
+
+  function chooseCard() {
+    const choices = cards.filter(item => item !== previousDraw && eligibleDrinks(item).length > 0);
+    return pick(choices);
+  }
+
+  document.querySelector('#draw').addEventListener('submit', async event => {
+    event.preventDefault();
+    if (button.disabled) return;
+    showDate(new Date());
+
+    if (card.classList.contains('flipped')) {
+      button.disabled = true;
+      caffeineFree.disabled = true;
+      card.classList.remove('flipped');
+      await Promise.allSettled(card.getAnimations().map(animation => animation.finished));
+      caffeineFree.disabled = false;
+      button.disabled = false;
+    }
+
+    const draw = chooseCard();
+    previousDraw = draw;
+    const order = pick(eligibleDrinks(draw));
+    reveal.querySelector('.arcana').textContent = draw.arcana;
+    reveal.querySelector('.sign').textContent = draw.tarot;
+    reveal.querySelector('.pairing span:first-child').textContent = order.pairZh;
+    reveal.querySelector('.pairing span:last-child').textContent = order.pairEn;
+    reveal.querySelector('.fortune span:first-child').textContent = draw.zh;
+    reveal.querySelector('.fortune span:last-child').textContent = draw.en;
+    reveal.querySelector('.brand').textContent = order.brand;
+    reveal.querySelector('.drink').textContent = order.drink;
+    reveal.setAttribute('aria-hidden', 'false');
+    card.classList.add('flipped');
+    button.textContent = 'Draw again';
+    announcement.textContent = draw.arcana + '. ' + draw.en + ' Today’s drink: ' + order.drink + ' from ' + order.brand + '. ' + order.pairEn;
+  });
+
+  caffeineFree.addEventListener('change', () => {
+    card.classList.remove('flipped');
+    reveal.setAttribute('aria-hidden', 'true');
+    button.disabled = false;
+    button.textContent = 'Draw today’s card';
+    announcement.textContent = '';
+  });
+</script>
+</body>
+</html>
